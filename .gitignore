@@ -1,0 +1,47 @@
+# Model weights — too large for git (use Git LFS or store separately)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files
+*.jsonl
+*.csv
+*.parquet
+*.h5
+*.hdf5
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Env / secrets
+.env
+*.key
+*.pem
+
+# Logs and temp
+*.log
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
